@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>骰子番茄钟</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #1A1A2E; color: #fff; font-family: -apple-system, sans-serif; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+h1 { font-size: 1.6rem; margin-bottom: 1rem; }
+.version { color: #6C5CE7; font-size: 1.1rem; margin-bottom: 2rem; }
+.btn { display: inline-block; background: #6C5CE7; color: #fff; padding: 12px 32px; border-radius: 8px; text-decoration: none; font-size: 1rem; margin: 6px; }
+.btn:hover { background: #4A3DB0; }
+</style>
+</head>
+<body>
+<h1>骰子番茄钟</h1>
+<p class="version" id="ver"></p>
+<a class="btn" id="dl" href="#">下载 APK</a>
+<script>
+fetch('version.json?' + Date.now()).then(r=>r.json()).then(d=>{
+  document.getElementById('ver').textContent = 'v' + d.version;
+  document.getElementById('dl').href = d.apk_url;
+});
+</script>
+</body>
+</html>
