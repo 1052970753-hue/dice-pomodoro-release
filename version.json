@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "apk_url": "https://github.com/1052970753-hue/dice-pomodoro-release/releases/latest/download/app-release.apk",
-  "changelog": "摇骰子增加音效，新增应用内更新检测"
+  "changelog": "更新应用图标为云朵标志"
 }
